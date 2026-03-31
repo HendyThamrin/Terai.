@@ -1,2 +1,2 @@
 # Example of config.py
-BOT_TOKEN = 'your-token-here'
+BOT_TOKEN = '7866835274:AAFHFO7pBZHRFlIA47cdsISvS8PhZA_JLqQ'
